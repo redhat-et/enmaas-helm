@@ -130,7 +130,7 @@ praxis:
   image:
     repository: quay.io/redhat-et/praxis-ai
     tag: ""
-    digest: "sha256:240bcdaa73f4ca81a670dc0451db3072aa5190eca71f2af13c5ddfb75e49abdc"
+    digest: "sha256:dade2b1162fefd7ac81a2e77550163b12baec499bad5549d9132af6234c39a5b"
     pullPolicy: IfNotPresent
 
   # -- Soft nofile rlimit raised at startup via /bin/sh for high-concurrency SSE streams.
