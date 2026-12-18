@@ -10,7 +10,7 @@ It deploys the complete EnMaaS stack using pinned images by default. The chart r
 
 | Component | Role | Values Path | Image Repository | Pinned Digest | Source Project |
 |---|---|---|---|---|---|
-| Praxis AI Gateway | OpenAI and Anthropic API proxy, authentication, routing, and SSE metering | `praxis.image` | `quay.io/redhat-et/praxis-ai` | `sha256:240bcdaa73f4ca81a670dc0451db3072aa5190eca71f2af13c5ddfb75e49abdc` | [`redhat-et/praxis-ai`](https://github.com/redhat-et/praxis-ai) |
+| Praxis AI Gateway | OpenAI and Anthropic API proxy, authentication, routing, and SSE metering | `praxis.image` | `quay.io/redhat-et/praxis-ai` | `sha256:dade2b1162fefd7ac81a2e77550163b12baec499bad5549d9132af6234c39a5b` | [`redhat-et/praxis-ai`](https://github.com/redhat-et/praxis-ai) |
 | MaaS API | API-key issuance, revocation, and internal validation | `maasApi.image` | `quay.io/redhat-et/enmaas-api` | `sha-b169f5a725c30edfb2aafaa289d3621ffaf27345` / `sha256:cadfb155250de3db167888f82eb532122aa7b4e0ad55f9c22a849b61eb295878` | [`redhat-et/maas-api`](https://github.com/redhat-et/maas-api) |
 | PriceTag Metering API and dashboard | Quota enforcement, spend tracking, management and partner APIs, and dashboard | `metering.image` | `quay.io/redhat-et/pricetag-metering` | `sha256:e3984676f7596a75d25dad4b1c1514d9836ae9017920007e0b9fdea01765457e` | [`redhat-et/pricetag-metering`](https://github.com/redhat-et/pricetag-metering) |
 | PriceTag rollup worker, when enabled | Dedicated maintenance and backfill worker using the metering image | `metering.image` | `quay.io/redhat-et/pricetag-metering` | `sha256:e3984676f7596a75d25dad4b1c1514d9836ae9017920007e0b9fdea01765457e` | [`redhat-et/pricetag-metering`](https://github.com/redhat-et/pricetag-metering) |
