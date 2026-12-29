@@ -29,6 +29,8 @@ template-all: test-maas-api test-routing-overlays
 	! grep -q 'name: DEPLOYMENT_MODE' /tmp/enmaas-cluster-rendered.yaml
 	! grep -q 'name: MANAGEMENT_API_SECRET' /tmp/enmaas-cluster-rendered.yaml
 	helm template $(RELEASE) $(CHART_DIR) -f examples/values-openai.yaml >/dev/null
+	helm template $(RELEASE) $(CHART_DIR) --set praxis.allowPrivateUpstreams=true | grep -q 'allow_private_upstreams: true'
+	! helm template $(RELEASE) $(CHART_DIR) | grep -q 'allow_private_upstreams'
 	helm template $(RELEASE) $(CHART_DIR) -f examples/values-anthropic.yaml >/dev/null
 	helm template $(RELEASE) $(CHART_DIR) -f examples/values-multi-provider.yaml >/dev/null
 	helm template $(RELEASE) $(CHART_DIR) -f examples/values-external-postgres.yaml >/dev/null
